@@ -106,14 +106,15 @@ It uses React and Redux Toolkit for the frontend, Node.js and Express.js for the
 
 ## 📁 Project Structure
 
-AgriFlow is organized into two separate repositories.
+AgriFlow consists of separate frontend and backend projects.
 
 ### Frontend Structure
 
-```text
 agriculture-management-system/
 │
 ├── public/
+│   └── images/
+│
 ├── src/
 │   ├── app/
 │   │   └── redux/
@@ -124,37 +125,46 @@ agriculture-management-system/
 │   │       ├── selectors/
 │   │       └── store/
 │   │
+│   ├── assets/
 │   ├── components/
 │   ├── features/
 │   ├── layout/
 │   ├── pages/
+│   ├── services/
+│   ├── utils/
 │   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
 │   └── main.jsx
 │
+├── .env.example
+├── .gitignore
 ├── index.html
 ├── package.json
+├── package-lock.json
+├── vite.config.js
 └── README.md
-```
 
 ### Backend Structure
 
-```text
-agriflow-backend/
+backend/
 │
-├── Controllers/
+├── controllers/
 ├── middleware/
-├── Model/
+├── models/
+├── routes/
+├── scripts/
 ├── public/
 │   └── Images/
-├── Routes/
-├── scripts/
 │
+├── .env.example
+├── .gitignore
 ├── app.js
 ├── db.js
-├── testConnection.js
 ├── package.json
-└── .env
-```
+├── package-lock.json
+├── README.md
+└── testConnection.js
 
 ## ⚙️ Installation & Setup
 
